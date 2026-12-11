@@ -1,1 +1,13 @@
-{}
+{
+  "web": {
+    "version": 2,
+    "url": "https://raw.githubusercontent.com/shashwatabiswas/sendpack-updates/main/web/web-2.zip",
+    "sha256": "95a510851b7caa9b5d94e77344f21339270215d752325570869fa2d0cee9a4ec",
+    "note": "Auto-updates",
+    "minBuild": 3
+  },
+  "apk": {
+    "build": 3,
+    "url": "https://github.com/shashwatabiswas/sendpack-updates/releases/download/apk-3/SendPack.apk"
+  }
+}
