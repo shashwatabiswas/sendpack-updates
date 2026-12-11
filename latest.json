@@ -1,9 +1,9 @@
 {
   "web": {
-    "version": 4,
-    "url": "https://raw.githubusercontent.com/shashwatabiswas/sendpack-updates/main/web/web-4.zip",
-    "sha256": "d02089206c8bd6d85691bd6b8c4be7b5fc353729b0e15d4dbf065f65b7240b83",
-    "note": "New auto-capture scanner + delete items",
+    "version": 5,
+    "url": "https://raw.githubusercontent.com/shashwatabiswas/sendpack-updates/main/web/web-5.zip",
+    "sha256": "9c03d509d64c7ec003c271045b6630b0e21053200992a4432a07d593331e0389",
+    "note": "Google scanner is back (Quick scan kept)",
     "minBuild": 4
   },
   "apk": {
