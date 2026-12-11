@@ -1,13 +1,13 @@
 {
   "web": {
-    "version": 3,
-    "url": "https://raw.githubusercontent.com/shashwatabiswas/sendpack-updates/main/web/web-3.zip",
-    "sha256": "6a79c7114f6dc2fbffd97dea64e82e310cd0193b1a75350af4800accee783050",
-    "note": "No more duplicate files",
-    "minBuild": 3
+    "version": 4,
+    "url": "https://raw.githubusercontent.com/shashwatabiswas/sendpack-updates/main/web/web-4.zip",
+    "sha256": "d02089206c8bd6d85691bd6b8c4be7b5fc353729b0e15d4dbf065f65b7240b83",
+    "note": "New auto-capture scanner + delete items",
+    "minBuild": 4
   },
   "apk": {
-    "build": 3,
-    "url": "https://github.com/shashwatabiswas/sendpack-updates/releases/download/apk-3/SendPack.apk"
+    "build": 4,
+    "url": "https://github.com/shashwatabiswas/sendpack-updates/releases/download/apk-4/SendPack.apk"
   }
 }
